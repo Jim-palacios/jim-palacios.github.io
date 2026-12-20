@@ -347,3 +347,15 @@ h1, h2, h3, .logo {
     letter-spacing: 2px;
     text-transform: uppercase;
 }
+/* About section text alignment */
+#about p:not(.section-label) {
+    text-align: justify;
+    line-height: 1.75;
+}
+
+/* Better readability on mobile */
+@media (max-width: 600px) {
+    #about p:not(.section-label) {
+        text-align: left;
+    }
+}

@@ -395,13 +395,22 @@ body.dark-theme .skills-table tbody th { color:#F1F5F9; }
 }
 
 
-/* Portrait in the About section */
-.about-photo-wrap {
-    float: right;
-    width: min(32%, 280px);
-    margin: 0 0 28px 38px;
+/* About layout: text on the left, compact portrait on the right */
+#about .about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    align-items: start;
+    gap: 42px;
 }
-.about-photo {
+#about .about-content {
+    min-width: 0;
+}
+#about .about-photo-wrap {
+    width: 100%;
+    max-width: 230px;
+    margin: 8px 0 0;
+}
+#about .about-photo {
     display: block;
     width: 100%;
     aspect-ratio: 4 / 5;
@@ -410,10 +419,14 @@ body.dark-theme .skills-table tbody th { color:#F1F5F9; }
     border: 1px solid var(--border);
     box-shadow: 0 8px 24px rgba(20, 36, 58, 0.12);
 }
-@media (max-width: 600px) {
-    .about-photo-wrap {
-        float: none;
-        width: min(72%, 260px);
-        margin: 0 auto 30px;
+@media (max-width: 700px) {
+    #about .about-layout {
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+    #about .about-photo-wrap {
+        grid-row: 1;
+        width: min(58%, 210px);
+        margin: 0 auto;
     }
 }

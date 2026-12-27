@@ -1,13 +1,11 @@
 // Language switcher: navigate to the equivalent page in the other language.
 const languageButton = document.getElementById("language-toggle");
 const languageTargets = {
-  "/": "/es/",
-  "/index.html": "/es/",
+  "/": "/es/", "/index.html": "/es/",
   "/research.html": "/es/investigacion.html",
   "/research-themes.html": "/es/lineas-de-investigacion.html",
   "/publications.html": "/es/publicaciones.html",
-  "/es/": "/",
-  "/es/index.html": "/",
+  "/es/": "/", "/es/index.html": "/",
   "/es/investigacion.html": "/research.html",
   "/es/lineas-de-investigacion.html": "/research-themes.html",
   "/es/publicaciones.html": "/publications.html"

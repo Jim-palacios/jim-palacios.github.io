@@ -1,7 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jimpalacios.com/</loc></url>
-<url><loc>https://jimpalacios.com/research-themes.html</loc></url>
-<url><loc>https://jimpalacios.com/publications.html</loc></url>
-  <url><loc>https://jimpalacios.com/research.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jimpalacios.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimpalacios.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jimpalacios.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimpalacios.com/" />
+  </url>
+  <url>
+    <loc>https://jimpalacios.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimpalacios.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jimpalacios.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimpalacios.com/" />
+  </url>
+  <url>
+    <loc>https://jimpalacios.com/research.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimpalacios.com/research.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jimpalacios.com/es/investigacion.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimpalacios.com/research.html" />
+  </url>
+  <url>
+    <loc>https://jimpalacios.com/es/investigacion.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimpalacios.com/research.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jimpalacios.com/es/investigacion.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimpalacios.com/research.html" />
+  </url>
+  <url>
+    <loc>https://jimpalacios.com/research-themes.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimpalacios.com/research-themes.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jimpalacios.com/es/lineas-de-investigacion.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimpalacios.com/research-themes.html" />
+  </url>
+  <url>
+    <loc>https://jimpalacios.com/es/lineas-de-investigacion.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimpalacios.com/research-themes.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jimpalacios.com/es/lineas-de-investigacion.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimpalacios.com/research-themes.html" />
+  </url>
+  <url>
+    <loc>https://jimpalacios.com/publications.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimpalacios.com/publications.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jimpalacios.com/es/publicaciones.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimpalacios.com/publications.html" />
+  </url>
+  <url>
+    <loc>https://jimpalacios.com/es/publicaciones.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimpalacios.com/publications.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jimpalacios.com/es/publicaciones.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimpalacios.com/publications.html" />
+  </url>
 </urlset>
